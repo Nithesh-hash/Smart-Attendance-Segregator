@@ -263,7 +263,6 @@ APP_PASS=
 | --------- | ------------------- |
 | Developer | Nithesh Kumar T     |
 | Developer | Umair Ahmed R       |
-| Developer | Srishti Singh       |
 | Mentor    | Dr. Jothish Kumar M |
 
 ---
